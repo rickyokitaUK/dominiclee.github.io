@@ -1,6 +1,2 @@
 User-agent: *
-Allow: /
-Disallow: /legacy/
-Disallow: /app/
-
-Sitemap: https://dominiclee.com/sitemap.xml
+Disallow: /
